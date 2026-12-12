@@ -572,6 +572,18 @@ But with all that said, *they worked*. So good luck to you, and please don't hes
 <li>Soldering station with "helping hands"</li>
 </ul>
 
+#### Note: Improving the probe design
+
+<p>The temperature probes proved to be the most failure-prone part of my sensors. If I were doing it all over again, I would try to improve my design. Some ideas for this:</p>
+<ul>
+<li>Try improving the robustness of the solder connections between the tiny thermistor leads and the larger cable strands.</li>
+<li>Shadman Amin of UCSB Geography has found that the epoxy I used may not survive well in colder environments.</li>
+<li>Shadman also suggests doing immersion testing on probes to verify any new design is water-tight.</li>
+<li>Pete Marchetto of Fieldkit suggested using Alpha Wire's FIT-300 heat shrink tubing for better weatherproofing.</li>
+<li>Pete also suggested thoroughly cleaning flux off of the tiny wire solder connections using isopropanol.</li>
+<li>Pete also suggested putting a chunk of solid hot glue inside the heat shrink so that it fully seals the inside of the probes as the heat shrink tubing shrinks down.</li>
+</ul> 
+
 #### Step 1: Assembling the thermistor probes
 
 <div class="sapflow-step-figure-stack">
